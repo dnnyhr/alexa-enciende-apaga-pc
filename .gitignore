@@ -1,0 +1,7 @@
+# Claves: cada instalación crea la suya, nunca se suben
+*.clave
+apagado.json
+*.log
+__pycache__/
+alexa-wol-arm
+alexa-wol-aarch64
